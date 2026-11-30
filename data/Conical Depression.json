@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Copyable",
     "records": [
+        {
+            "user": "Meridiem",
+            "link": "https://www.youtube.com/watch?v=U-ub3W929iQ",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
