@@ -8,5 +8,9 @@
     "percentToQualify": 100,
     "password": "Copyable",
     "records": [
-    ]
-}
+    {
+            "user": "idfkNatan",
+            "link": "https://www.youtube.com/watch?v=2W2IMuP6YFo",
+            "percent": 100,
+            "hz": 60
+        }
